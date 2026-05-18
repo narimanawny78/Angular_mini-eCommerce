@@ -1,0 +1,153 @@
+.details-container{
+
+  display: flex;
+
+  gap: 50px;
+
+  padding: 50px 80px;
+
+}
+
+.image-section{
+
+  flex: 1;
+
+  background-color: #f4f4f4;
+
+  border-radius: 20px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  padding: 30px;
+
+}
+
+.image-section img{
+
+  width: 100%;
+
+  max-width: 450px;
+
+  object-fit: contain;
+
+}
+
+.info-section{
+
+  flex: 1;
+
+}
+
+.info-section h1{
+
+  margin-bottom: 20px;
+
+}
+
+.brand,
+.category,
+.description{
+
+  margin-bottom: 15px;
+
+  color: gray;
+
+}
+
+.stars{
+
+  margin-bottom: 15px;
+
+}
+
+.price-section{
+
+  margin: 20px 0;
+
+}
+
+.old-price{
+
+  text-decoration: line-through;
+
+  color: gray;
+
+  margin-right: 10px;
+
+  font-size: 20px;
+
+}
+
+.new-price{
+
+  color: green;
+
+  font-size: 28px;
+
+  font-weight: bold;
+
+}
+
+.in-stock{
+
+  color: green;
+
+  font-weight: bold;
+
+  margin-top: 15px;
+
+}
+
+.out-stock{
+
+  color: red;
+
+  font-weight: bold;
+
+  margin-top: 15px;
+
+}
+
+button{
+
+  margin-top: 25px;
+
+  padding: 12px 40px;
+
+  border: none;
+
+  background-color: #0b5d3f;
+
+  color: white;
+
+  border-radius: 30px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+
+  transition: 0.3s;
+
+}
+
+button:hover{
+
+  opacity: 0.8;
+
+}
+
+@media(max-width:768px){
+
+  .details-container{
+
+    flex-direction: column;
+
+    padding: 20px;
+
+  }
+
+}

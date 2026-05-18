@@ -1,0 +1,63 @@
+<div class="card" (click)="goToDetails()">
+
+  @if(product.stock > 0){
+
+    <span class="badge in-stock">
+      In Stock
+    </span>
+
+  }
+  @else {
+
+    <span class="badge out-stock">
+      Out Of Stock
+    </span>
+
+  }
+
+
+  <img [src]="product.images[0]" alt="product">
+
+  <h3>{{product.title}}</h3>
+
+  <p class="description">
+    {{product.description}}
+  </p>
+
+
+  <div class="stars">
+
+    @for(star of getStars(product.rating); track $index){
+
+      <span>⭐</span>
+
+    }
+
+  </div>
+
+
+  @if(product.discountPercentage){
+
+    <div class="price-section">
+
+      <span class="old-price">
+        {{product.price}}$
+      </span>
+
+      <span class="new-price">
+        {{product.price | discountPrice:product.discountPercentage}}$
+      </span>
+
+    </div>
+
+  }
+  @else {
+
+    <p class="price">
+      {{product.price}}$
+    </p>
+
+  }
+
+  <button (click)="addToCart($event)">Add To Cart</button>
+</div>

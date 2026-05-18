@@ -1,0 +1,87 @@
+<div class="details-container">
+
+  <div class="image-section">
+
+    <img [src]="product.images[0]" alt="product">
+
+  </div>
+
+
+  <div class="info-section">
+
+    <h1>{{product.title}}</h1>
+
+    <p class="brand">
+      Brand: {{product.brand}}
+    </p>
+
+    <p class="category">
+      Category: {{product.category}}
+    </p>
+
+    <div class="stars">
+
+      @for(star of getStars(product.rating); track $index){
+
+        <span>⭐</span>
+
+      }
+
+    </div>
+
+
+    <p class="description">
+      {{product.description}}
+    </p>
+
+
+    @if(product.discountPercentage){
+
+      <div class="price-section">
+
+        <span class="old-price">
+          {{product.price}}$
+        </span>
+
+        <span class="new-price">
+          {{
+            product.price |
+            discountPrice:product.discountPercentage
+          }}$
+        </span>
+
+      </div>
+
+    }
+    @else {
+
+      <h2>
+        {{product.price}}$
+      </h2>
+
+    }
+
+
+    @if(product.stock > 0){
+
+      <p class="in-stock">
+        In Stock
+      </p>
+
+    }
+    @else {
+
+      <p class="out-stock">
+        Out Of Stock
+      </p>
+
+    }
+
+
+    <button>
+      Buy Now
+    </button>
+
+  </div>
+
+</div>

@@ -1,0 +1,51 @@
+.not-found{
+
+  height: 80vh;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+}
+
+.not-found h1{
+
+  font-size: 120px;
+
+  color: red;
+
+}
+
+.not-found h2{
+
+  margin-bottom: 15px;
+
+}
+
+.not-found p{
+
+  color: gray;
+
+  margin-bottom: 20px;
+
+}
+
+.not-found button{
+
+  padding: 12px 25px;
+
+  border: none;
+
+  border-radius: 30px;
+
+  background-color: black;
+
+  color: white;
+
+  cursor: pointer;
+
+}

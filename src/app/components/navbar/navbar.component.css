@@ -1,0 +1,74 @@
+/* nav {
+  display: flex;
+  gap: 20px;
+  background: #eee;
+  padding: 15px;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+} */
+
+/* 👇 ده المهم */
+/* .active {
+  color: orange;
+} */
+
+
+.navbar{
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 60px;
+
+  background-color: white;
+
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+
+  position: sticky;
+  top: 0;
+
+  z-index: 1000;
+
+}
+
+.logo{
+
+  font-size: 22px;
+  font-weight: bold;
+
+}
+
+.links{
+
+  display: flex;
+  gap: 25px;
+  align-items: center;
+
+}
+
+.links a{
+
+  text-decoration: none;
+  color: black;
+  font-weight: 600;
+
+  transition: 0.3s;
+
+}
+
+.links a:hover{
+
+  color: orange;
+
+}
+
+.active{
+
+  color: orange !important;
+
+}

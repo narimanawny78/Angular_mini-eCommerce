@@ -1,0 +1,31 @@
+<div class="form-container">
+  <form [formGroup]="registerForm" (ngSubmit)="register()">
+    <h1>Register</h1>
+
+    <input type="text" placeholder="Username" formControlName="username">
+
+    @if (registerForm.get('username')?.invalid && registerForm.get('username')?.touched) {
+      <p class="error">
+        Username Must Be At Least 3 Characters
+      </p>
+    }
+
+    <input type="email" placeholder="Email" formControlName="email">
+
+    @if (registerForm.get('email')?.invalid && registerForm.get('email')?.touched) {
+      <p class="error">
+        Invalid Email
+      </p>
+    }
+
+    <input type="password" placeholder="Password" formControlName="password">
+
+    @if (registerForm.get('password')?.invalid && registerForm.get('password')?.touched) {
+      <p class="error">
+        Password Must Be At Least 6 Characters
+      </p>
+    }
+
+    <button [disabled]="registerForm.invalid" >Register</button>
+  </form>
+</div>

@@ -1,1 +1,37 @@
 /* You can add global styles to this file, and also import other style files */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* Global Styles */
+
+@media(max-width:768px){
+
+  .details-container{
+
+    flex-direction: column;
+
+    padding: 20px;
+
+  }
+
+  .navbar{
+
+    padding: 20px;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+  }
+
+  .products{
+
+    padding: 20px;
+
+  }
+
+}

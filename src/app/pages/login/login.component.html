@@ -1,0 +1,20 @@
+<div class="form-container">
+  <form #loginForm="ngForm" (ngSubmit)="login()">
+    <h1>Login</h1>
+    <input type="email" name="email" placeholder="Enter Your Email" [(ngModel)]="user.email" required email #email="ngModel">
+    @if (email.invalid && email.touched) {
+      <p class="error">
+        Invalid Email
+      </p>
+    }
+    <input type="password" name="password" placeholder="Enter Your password" [(ngModel)]="user.password" required email #password="ngModel">
+    @if (password.invalid && password.touched) {
+      <p class="error">
+        Password Must Be At Least 6 Characters
+      </p>
+    }
+    <button [disabled]="loginForm.invalid">
+      Login
+    </button>
+  </form>
+</div>
